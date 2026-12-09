@@ -1,0 +1,8 @@
+{
+  "name": "KasKu – Sistem Informasi Kas Kelas",
+  "description": "Aplikasi pengelolaan keuangan kas kelas digital untuk mencatat iuran anggota, pengeluaran, tunggakan, dan laporan keuangan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
